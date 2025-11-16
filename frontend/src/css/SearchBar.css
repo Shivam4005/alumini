@@ -1,0 +1,42 @@
+.searchbar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.search-input {
+  display: flex;
+  align-items: center;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  width: 60%;
+}
+
+.search-input .icon {
+  margin-right: 8px;
+  color: #6b7280;
+}
+
+.search-input input {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+}
+
+.filter-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filter-btn:hover {
+  background: #1d4ed8;
+}
